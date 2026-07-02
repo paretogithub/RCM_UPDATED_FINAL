@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Secrets / env  (sample-env.txt is intentionally NOT ignored — placeholders only)
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+secrets/
+
+# Runtime
+logs/
+*.log
+*_write_test.tmp
+test_write.tmp
+
+# OS
+.DS_Store
+
+# Local DB backups
+data/*.db.bak
